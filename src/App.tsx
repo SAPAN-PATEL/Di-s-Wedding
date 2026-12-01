@@ -48,9 +48,9 @@ export default function App() {
     seconds: 0,
   });
 
-  // Calculate dynamic countdown (targeting future celebration date February 2, 2027)
+  // Calculate dynamic countdown (targeting wedding date February 2, 2027 at 5:30 PM IST)
   useEffect(() => {
-    const targetDate = new Date('2027-02-02T00:00:00-08:00').getTime();
+    const targetDate = new Date('2027-02-02T17:30:00+05:30').getTime();
 
     const updateTimer = () => {
       const now = new Date().getTime();
@@ -167,14 +167,14 @@ export default function App() {
               <div className="inline-flex items-center justify-center gap-3">
                 
                 <img
-                  src="/assets/aistudio/Golden_Om_Mandala_Emblem-removebg-preview_4bafa58b.png"
+                  src="src/assets/images/Golden_Om_Mandala.png"
                   alt="Om Mandala"
                   className="w-10 h-10 object-contain drop-shadow-sm select-none"
                   id="om-symbol"
                 />
                 <div className="w-[1px] h-6 bg-[#c5a880]/30" />
                 <img
-                  src="/assets/aistudio/Golden_Ganesha_on_Black_8136df1c.png"
+                  src="src/assets/images/Golden Ganesha.png"
                   alt="Lord Ganesha"
                   className="w-10 h-10 object-contain drop-shadow-sm select-none"
                   id="ganesha-hero-img"
@@ -213,7 +213,7 @@ export default function App() {
               <div className="absolute inset-0 border border-[#c5a880]/30 rounded-t-full rounded-b-3xl m-2 pointer-events-none" />
               
               <img
-                src="src/assets/images/Photo-1.JPG"
+                src="src/assets/images/12.jpeg"
                 alt="Dhruv & Krishna"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover grayscale-[8%] brightness-[102%] hover:scale-105 transition-transform duration-700"

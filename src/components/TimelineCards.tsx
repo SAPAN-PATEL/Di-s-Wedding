@@ -219,68 +219,34 @@ function CarnivalPoster({ item, isPlaying, onAudioToggle }: { item: CeremonyItem
   );
 }
 
-// 4B. Sangeet Poster (Day 2 - Midnight Blue & Velvet Red / Glitz & Glam)
-function SangeetPoster({ item, isPlaying, onAudioToggle }: { item: CeremonyItem; isPlaying: boolean; onAudioToggle: (e: React.MouseEvent) => void }) {
+// 4B. Haldi Poster (Day 2 - Traditional Haldi Invitation Video)
+function SangeetPoster({ item: _item, isPlaying: _isPlaying, onAudioToggle: _onAudioToggle }: { item: CeremonyItem; isPlaying: boolean; onAudioToggle: (e: React.MouseEvent) => void }) {
   return (
-    <div className="relative aspect-[1240/1748] w-full rounded-3xl overflow-hidden shadow-[0_12px_45px_rgba(15,23,42,0.35)] border border-[#3b3558] flex flex-col justify-between p-6 select-none bg-gradient-to-b from-[#0a0f1d] via-[#1a142e] to-[#361324] text-white">
-      {/* Floating Sparkles & Golden Stars */}
-      <FloatingParticlesOverlay count={18} type="sparkles" />
+    <div className="relative aspect-[9/16] w-full rounded-3xl overflow-hidden shadow-[0_12px_45px_rgba(160,115,30,0.22)] border border-[#ebd6be] flex flex-col justify-between p-6 select-none bg-[#fdf9eb]">
+      {/* Background Haldi Ceremony Invitation Video */}
+      <video
+        src="src/assets/images/Yellow Traditional Haldi Ceremony Indian Wedding Invitation Mobile Video.mp4"
+        autoPlay
+        muted
+        playsInline
+        preload="auto"
+        className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
+      />
+
+      {/* Subtle Warm Vignette */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#3d2b07]/25 via-transparent to-[#3d2b07]/30 pointer-events-none" />
+
+      {/* Floating Sparkles & Petals */}
+      <FloatingParticlesOverlay count={16} type="sparkles" />
 
       {/* Ornate Gold Filigree Corners */}
-      <div className="absolute top-3 left-3 w-10 h-10 border-t-2 border-l-2 border-[#eab561]/60 rounded-tl-xl pointer-events-none" />
-      <div className="absolute top-3 right-3 w-10 h-10 border-t-2 border-r-2 border-[#eab561]/60 rounded-tr-xl pointer-events-none" />
-      <div className="absolute bottom-3 left-3 w-10 h-10 border-b-2 border-l-2 border-[#eab561]/60 rounded-bl-xl pointer-events-none" />
-      <div className="absolute bottom-3 right-3 w-10 h-10 border-b-2 border-r-2 border-[#eab561]/60 rounded-br-xl pointer-events-none" />
-
-      {/* Radial Stage Spotlight Glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-64 bg-radial from-[#d4af37]/20 via-[#8b5cf6]/10 to-transparent blur-2xl pointer-events-none" />
-
-      {/* Top Header Card Stamp */}
-      <div className="relative z-10 text-center pt-2">
-        <span className="font-sans text-[10px] tracking-[0.3em] uppercase font-bold text-[#f2d08a]">
-          {item.subTitle || 'MYSTIC & MAGIC'}
-        </span>
-        <div className="w-8 h-[1px] bg-[#f2d08a]/40 mx-auto mt-1" />
-      </div>
-
-      {/* Centerpiece Content Overlay */}
-      <div className="relative z-10 text-center my-auto px-2">
-        <span className="font-serif italic text-sm text-[#f6d89b]/90 block mb-1">
-          An evening of melody & dance
-        </span>
-        <h3 className="font-script text-5xl md:text-6xl text-[#fbeecb] drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)] tracking-wide font-normal">
-          {item.title}
-        </h3>
-        
-        {/* Formatted Date: Thursday | 28 | May 2026 */}
-        <div className="mt-4 inline-flex items-center justify-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-[#eab561]/40 text-[#fdedc9] shadow-xs">
-          <span className="font-serif text-xs font-semibold tracking-wider">
-            {item.formattedDate || 'Thursday | 28 | May 2026'}
-          </span>
-        </div>
-
-        {/* Time & Theme */}
-        <div className="mt-3.5 space-y-1">
-          <p className="font-sans text-xs font-medium text-[#f2d5a3]">
-            {item.timeLabel}
-          </p>
-          {/* <p className="font-sans text-[11px] uppercase tracking-wider text-[#e6b865] font-semibold flex items-center justify-center gap-1.5">
-            <Sparkles className="w-3 h-3 text-[#fde047]" />
-            {item.theme}
-            <Sparkles className="w-3 h-3 text-[#fde047]" />
-          </p> */}
-        </div>
-      </div>
-
-      {/* Bottom Motif */}
-      <div className="relative z-10 text-center pb-2">
-        <span className="font-serif italic text-[11px] text-[#eed4af]/70">
-          Get ready to dance to unforgettable Bollywood & Punjabi rhythms
-        </span>
-      </div>
+      <div className="absolute top-3 left-3 w-10 h-10 border-t-2 border-l-2 border-[#eab561]/70 rounded-tl-xl pointer-events-none" />
+      <div className="absolute top-3 right-3 w-10 h-10 border-t-2 border-r-2 border-[#eab561]/70 rounded-tr-xl pointer-events-none" />
+      <div className="absolute bottom-3 left-3 w-10 h-10 border-b-2 border-l-2 border-[#eab561]/70 rounded-bl-xl pointer-events-none" />
+      <div className="absolute bottom-3 right-3 w-10 h-10 border-b-2 border-r-2 border-[#eab561]/70 rounded-br-xl pointer-events-none" />
 
       {/* Audio Button (Commented out) */}
-      {/* <PosterAudioToggle isPlaying={isPlaying} onToggle={onAudioToggle} /> */}
+      {/* <PosterAudioToggle isPlaying={_isPlaying} onToggle={_onAudioToggle} /> */}
     </div>
   );
 }
@@ -367,12 +333,16 @@ function ReceptionPoster({ item, isPlaying, onAudioToggle }: { item: CeremonyIte
 // 4D. Muhurtham Poster (Day 4 - Royal Wedding Mandap with User's Uploaded Card Image!)
 function MuhurthamPoster({ item, isPlaying, onAudioToggle }: { item: CeremonyItem; isPlaying: boolean; onAudioToggle: (e: React.MouseEvent) => void }) {
   return (
-    <div className="relative aspect-[1240/1748] w-full rounded-3xl overflow-hidden shadow-[0_12px_45px_rgba(100,20,30,0.25)] border border-[#ebd6be] flex flex-col justify-between p-6 select-none bg-[#fbf7f0]">
+    <div className="relative aspect-[9/16] w-full rounded-3xl overflow-hidden shadow-[0_12px_45px_rgba(100,20,30,0.25)] border border-[#ebd6be] flex flex-col justify-between p-6 select-none bg-[#fbf7f0]">
       {/* Background Royal Artwork directly from user's uploaded invitation asset */}
-      <img
-        src="src/assets/images/The Muhurtham.png"
-        alt="Dhruv & Krishna Sacred Muhurtham Royal Mandap"
-        className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none transition-transform duration-1000 group-hover:scale-105"
+      <video
+        src="src/assets/images/Pink White Traditional Indian Wedding Invitation Mobile Video.mp4"
+        autoPlay
+        
+        muted
+        playsInline
+        preload="auto"
+        className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
       />
 
       {/* Subtle Warm Vignette & Typography Contrast Enhancer Gradient */}
@@ -386,48 +356,6 @@ function MuhurthamPoster({ item, isPlaying, onAudioToggle }: { item: CeremonyIte
       <div className="absolute top-3 right-3 w-10 h-10 border-t-2 border-r-2 border-[#f3d99e] rounded-tr-xl pointer-events-none" />
       <div className="absolute bottom-3 left-3 w-10 h-10 border-b-2 border-l-2 border-[#f3d99e] rounded-bl-xl pointer-events-none" />
       <div className="absolute bottom-3 right-3 w-10 h-10 border-b-2 border-r-2 border-[#f3d99e] rounded-br-xl pointer-events-none" />
-
-      {/* Top Header Card Stamp */}
-      <div className="relative z-10 text-center pt-2">
-        <span className="font-sans text-[10px] tracking-[0.3em] uppercase font-bold text-[#fae1a6] drop-shadow-md">
-          {item.subTitle || 'ANAND KARAJ & WEDDING'}
-        </span>
-        <div className="w-8 h-[1px] bg-[#fae1a6]/60 mx-auto mt-1" />
-      </div>
-
-      {/* Centerpiece Content Overlay */}
-      <div className="relative z-10 text-center h-[181.5px] mt-[34.968999999999994px] mb-[238.969px] pl-[8px] pr-2">
-        <span className="font-serif italic text-sm text-[#fdf0d5] block mb-1 drop-shadow-md">
-          The Sacred Union 
-        </span> <br/>
-        <h3 className="font-script text-5xl md:text-6xl text-[#fff5e0] drop-shadow-[0_4px_18px_rgba(0,0,0,0.85)] tracking-wide font-normal">
-          {item.title}
-        </h3>
-        
-        {/* Formatted Date: Saturday | 30 | May 2026 */}
-        <div className="mt-4 inline-flex items-center justify-center gap-2.5 px-4 py-1.5 rounded-full bg-black/35 backdrop-blur-md border border-[#f3d99e]/60 text-[#fae6bb] shadow-sm">
-          <span className="font-serif text-xs font-semibold tracking-wider">
-            {item.formattedDate || 'Tuesday | 02 | Fab 2027'}
-          </span>
-        </div>
-
-        {/* Time & Theme */}
-        <div className="mt-3.5 space-y-1">
-          <p className="font-sans text-xs font-medium text-white drop-shadow-md">
-            {item.timeLabel}
-          </p>
-          {/* <p className="font-sans text-[11px] uppercase tracking-wider text-[#fae1a6] font-semibold drop-shadow-md">
-            {item.theme}
-          </p> */}
-        </div>
-      </div>
-
-      {/* Bottom Motif */}
-      <div className="relative z-10 text-center pb-2">
-        <span className="font-serif italic text-[11px] text-[#fbeecb] drop-shadow-md">
-          Four sacred rounds around Guru Granth Sahib Ji
-        </span>
-      </div>
 
       {/* Audio Button (Commented out) */}
       {/* <PosterAudioToggle isPlaying={isPlaying} onToggle={onAudioToggle} /> */}
@@ -641,9 +569,7 @@ function VenueMapCard({ item, onOpenMap }: { item: CeremonyItem; onOpenMap: (ite
             {item.dateLabel} • {item.timeLabel}
           </span>
         </div>
-        <span className="font-mono text-[10px] text-gray-400 bg-gray-100 px-2 py-0.5 rounded font-bold">
-          DAY {item.day}
-        </span>
+        
       </div>
 
       {/* Venue Name & Full Address */}
