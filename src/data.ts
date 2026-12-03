@@ -77,7 +77,7 @@ export const ceremoniesData: CeremonyItem[] = [
     day: 2,
     dateKey: '02/01/2027',
     dayOfWeek: 'Monday',
-    title: 'Sangeet',
+    title: 'Haldi',
     dateLabel: 'Monday, 01 Feb 2027',
     formattedDate: 'Monday | 01 | Feb 2027',
     timeLabel: '5:45 PM Onwards',
